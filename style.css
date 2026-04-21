@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffebee;
+    font-family: sans-serif;
+    overflow: hidden;
+    touch-action: none; /* مهمة جداً للتلفون */
+}
+
+h1 { color: #d81b60; margin-bottom: 30px; }
+
+.buttons-container {
+    display: flex;
+    gap: 50px; /* مسافة بين الأزرار فالبدية */
+    align-items: center;
+    justify-content: center;
+    min-width: 300px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background-color: #4caf50;
+    color: white;
+}
+
+#noBtn {
+    background-color: #f44336;
+    color: white;
+    /* كيبدا فبلاصتو عاد كيولي absolute فاش كيهرب */
+    position: relative; 
+    transition: left 0.2s ease, top 0.2s ease;
+    z-index: 100;
+}
+
+.hidden { display: none !important; }
+
+#catArea { text-align: center; }
+.cat-image { max-width: 80%; border: 5px solid red; border-radius: 15px; }
